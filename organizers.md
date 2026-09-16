@@ -35,6 +35,8 @@ permalink: /organizers/
       height="200"
       style="border-radius:50%; object-fit:cover; max-width:100%; height:auto; aspect-ratio: 1/1;">
     <p><em>MAHE Youwan</em></p>
+    <p>youwan.mahe[at]inria.fr</p>
+    
   </div>
   
   <div style="text-align: center; width: 200px;">
