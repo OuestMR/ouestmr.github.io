@@ -61,3 +61,4 @@ title: Programme
 * **Loane Vadaine** — Univ Rennes
 * **Moritz Baumann** — IMT Atlantique
 * **Chloé Roëre** — UR OPAALE
+* **Valentine Chouquet** — Empenn
